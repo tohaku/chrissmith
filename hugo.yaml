@@ -41,26 +41,6 @@ params:
     rssFullContent: true
     favicon: https://cdn.chris-smith.net/isometricAussie.webp
 
-    # seasonal website theme (set variant name, optional corner art)
-    # look in assets/scss/
-    themeVariant:
-        # active SCSS variant in assets/scss/style-*.scss
-        active: workshop
-        # per-variant background images (light/dark) used by theme switcher
-        backgrounds:
-            autumn:
-                light: https://cdn.chris-smith.net/themes/backgrounds/autumn.png
-                dark: https://cdn.chris-smith.net/themes/backgrounds/autumn.png
-            winter:
-                light:
-                dark:
-            spring:
-                light:
-                dark:
-            summer:
-                light:
-                dark:
-
     footer:
         since: 2025
         customText:

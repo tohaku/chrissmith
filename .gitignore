@@ -1,6 +1,9 @@
 # Hugo generated files
 /public/
 /resources/
+/serve/
+/server/
+.hugo_build.lock
 /static/resume/
 
 # OS generated files
@@ -18,17 +21,3 @@ node_modules/
 frontmatter.json
 .frontmatter/database/pinnedItemsDb.json
 .frontmatter/database/taxonomyDb.json
-public/index.xml
-public/sitemap.xml
-public/
-/public
-public/index.xml
-public/sitemap.xml
-public/index.html
-public/index.html
-public/categories/personal/index.xml
-public/posts/index.xml
-public/tags/personal/index.xml
-public/index.html
-resources/_gen/
-.hugo_build.lock

@@ -1,17 +1,3 @@
-{{/* Keep the base, selected variant and workshop overrides in one cached asset. */}}
-{{ $styles := slice (resources.Get "scss/style.scss") }}
-{{ $variantParam := .Site.Params.themeVariant }}
-{{ $variant := "" }}
-{{ if reflect.IsMap $variantParam }}
-    {{ $variant = $variantParam.active | default $variantParam.name | default "" }}
-{{ else }}
-    {{ $variant = $variantParam | default "" }}
-{{ end }}
-{{ if $variant }}
-    {{ with resources.Get (printf "scss/style-%s.scss" $variant) }}
-        {{ $styles = $styles | append . }}
-    {{ end }}
-{{ end }}
-{{ $styles = $styles | append (resources.Get "scss/workshop.scss") }}
+{{ $styles := slice (resources.Get "scss/style.scss") (resources.Get "scss/style-workshop.scss") (resources.Get "scss/workshop.scss") }}
 {{ $css := $styles | resources.Concat "scss/site.scss" | toCSS | minify | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
