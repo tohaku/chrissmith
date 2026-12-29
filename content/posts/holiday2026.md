@@ -16,12 +16,15 @@ Current List of project ideas
 - Custom ESP32 photo frame with Hermes integration
     - Will need Hermes voice also setup for this
 - ~~PocketID version 3 upgrade~~ - done!
-- Immich version upgrade
+- ~~Immich version upgrade~~ - done!
+    - ~~Upgrade Postgresql14 to Postgresql19~~
 - Vibe coding projects
     1. Vibe coded gamed
         - Tower climbing game inspired by Catherine
     2. ~~Blog CMS~~ - done!
     3. Duplicate Rom file detector with Romm integration
+- ~~Clean out orphaned images and fix bad file path mapping~~
+    - This was inspired by my Immich upgrade.  I had Hermes analyze my setup before upgrading because the user base have been reporting a lot of issues with PG19.  Hermes found that my file share mount was bad and helped fix it and copy over data to the new share so nothing would be lost.
 
 List of books
 - [The developers guide to AI](https://nostarch.com/developers-guide-to-ai)
