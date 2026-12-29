@@ -15,12 +15,12 @@ Current List of project ideas
 - Hermes Voice Setup
 - Custom ESP32 photo frame with Hermes integration
     - Will need Hermes voice also setup for this
-- PocketID version 4 upgrade
+- ~~PocketID version 3 upgrade~~ - done!
 - Immich version upgrade
 - Vibe coding projects
     1. Vibe coded gamed
         - Tower climbing game inspired by Catherine
-    2. Blog CMS
+    2. ~~Blog CMS~~ - done!
     3. Duplicate Rom file detector with Romm integration
 
 List of books
