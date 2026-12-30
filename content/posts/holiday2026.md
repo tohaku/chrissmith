@@ -18,6 +18,8 @@ Current List of project ideas
 - ~~PocketID version 3 upgrade~~ - done!
 - ~~Immich version upgrade~~ - done!
     - ~~Upgrade Postgresql14 to Postgresql19~~
+- Tracearr Setup
+    - Replacing Tautulli with something more modern that supports OIDC
 - Vibe coding projects
     1. Vibe coded gamed
         - Tower climbing game inspired by Catherine
