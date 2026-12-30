@@ -25,8 +25,9 @@ Current List of project ideas
         - Tower climbing game inspired by Catherine
     2. ~~Blog CMS~~ - done!
     3. Duplicate Rom file detector with Romm integration
+    4. Application that integrates with Romm and will download selected roms over https so they can be used with recomps more easily.
 - ~~Clean out orphaned images and fix bad file path mapping~~
-    - This was inspired by my Immich upgrade.  I had Hermes analyze my setup before upgrading because the user base have been reporting a lot of issues with PG19.  Hermes found that my file share mount was bad and helped fix it and copy over data to the new share so nothing would be lost.
+    
 
 List of books
 - [The developers guide to AI](https://nostarch.com/developers-guide-to-ai)
