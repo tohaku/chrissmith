@@ -9,10 +9,14 @@ image = "https://cdn.chris-smith.net/posts/frameport-cms/frameportheader-24a2215
 +++
 This was my favorite project over the break and completely unplanned.  It started off as me modifying my existing blog photo tool into what became a completely fleshed out vibe coded blog CMS system that I call Frameport.  I wanted to host this new system on my server instead of locally on my Mac so it would be device agnostic. But I also wanted it to be like other docker containers I've setup using Unraid docker templates so that when I make an update to the code, the update appears as available in Unraid.
 
-Side note my CMS system is pretty cool too. Instead of doing all of my blog posts in VS Code, my CMS system allows me to modify my markdown posts/pages, upload images to Cloudflare R2, preview articles, and publish changes to GitHub to appear on my blog, all from a web interface. 
-
 Changes were made to the code and an update appears as available in Unraid.
 ![Docker container with available update](https://cdn.chris-smith.net/posts/frameport-cms/screenshot-2026-12-27-at-7-25-04-pm-4bdb072b3f1a.webp)
+
+Side note my CMS system is pretty cool too. Instead of doing all of my blog posts in VS Code, my CMS system allows me to modify my markdown posts/pages, upload images to Cloudflare R2, preview articles, and publish changes to GitHub to appear on my blog, all from a web interface. 
+
+Peak at Frameport
+
+![Frameport image](https://cdn.chris-smith.net/posts/frameport-cms/screenshot-2026-12-27-at-8-39-54-pm-90eba8ee2b9e.webp)
 
 ## How did I get started?
 
